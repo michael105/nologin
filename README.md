@@ -1,0 +1,2 @@
+# nologin
+micro nologin
